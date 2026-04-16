@@ -1,0 +1,20 @@
+{
+  "name": "wayyoung-skills-marketplace",
+  "description": "wayyoung personal skills marketplace",
+  "owner": {
+    "name": "wayyoung",
+    "github": "wayyoungboy"
+  },
+  "plugins": [
+    {
+      "name": "wayyoung-skills",
+      "description": "wayyoung's personal skills library: dev habits, testing standards, and agent skills for Claude Code",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "wayyoung",
+        "github": "wayyoungboy"
+      }
+    }
+  ]
+}

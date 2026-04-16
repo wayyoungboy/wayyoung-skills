@@ -1,0 +1,19 @@
+{
+  "name": "wayyoung-skills",
+  "description": "wayyoung's personal skills library: dev habits, testing standards, and agent skills for Claude Code",
+  "version": "0.1.0",
+  "author": {
+    "name": "wayyoung",
+    "github": "wayyoungboy"
+  },
+  "homepage": "https://github.com/wayyoungboy/wayyoung-skills",
+  "repository": "https://github.com/wayyoungboy/wayyoung-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "dev-habits",
+    "testing",
+    "agents",
+    "code-review"
+  ]
+}
